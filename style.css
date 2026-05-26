@@ -1,0 +1,156 @@
+/* style.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right, #f3f9ff, #dbeeff);
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:linear-gradient(to right, #007bff, #00c6ff);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.profile-pic{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:6px solid white;
+    margin-bottom:20px;
+    object-fit:cover;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.3);
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:22px;
+}
+
+/* Navbar */
+nav{
+    background:#111;
+    padding:18px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:19px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00c6ff;
+}
+
+/* Container */
+.container{
+    width:85%;
+    margin:auto;
+}
+
+/* Sections */
+section{
+    padding:60px 0;
+}
+
+h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:30px;
+    color:#007bff;
+}
+
+/* About */
+.about{
+    background:white;
+    border-radius:15px;
+    margin:30px auto;
+    width:85%;
+    padding:40px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.1);
+}
+
+.about p{
+    text-align:center;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+/* Projects */
+.projects{
+    background:#f4faff;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-left:8px solid #007bff;
+    border-radius:15px;
+    box-shadow:0px 0px 12px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.project-card h3{
+    color:#007bff;
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+/* Skills */
+.skills{
+    text-align:center;
+    background:white;
+}
+
+.skill-box{
+    display:inline-block;
+    background:linear-gradient(to right, #007bff, #00c6ff);
+    color:white;
+    padding:14px 25px;
+    margin:12px;
+    border-radius:30px;
+    font-size:18px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* Contact */
+.contact{
+    background:#eef7ff;
+    text-align:center;
+}
+
+.contact p{
+    font-size:20px;
+    margin:12px;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:16px;
+}
